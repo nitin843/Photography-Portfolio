@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Boundless Moments</title>
+    <link rel="stylesheet" href="Photography.css">
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="Photography.html" class="logo">
+                <i class="fas fa-camera-retro"></i>
+                <span>Boundless Moments</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="Photography.html#home">Home</a></li>
+                <li><a href="Photography.html#portfolio">Portfolio</a></li>
+                <li><a href="Photography.html#gallery">Gallery</a></li>
+                <li><a href="Photography.html#contact">Contact</a></li>
+                <li><a href="admin.html" class="admin-link"><i class="fas fa-lock"></i> Admin</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Admin Dashboard -->
+    <div class="admin-page">
+        <div class="admin-container flex flex-col gap-12">
+            <!-- Hero -->
+            <div class="admin-hero">
+                <h1>Admin Dashboard</h1>
+                <p>Manage your portfolio content</p>
+            </div>
+
+            <!-- Stats -->
+            <div class="stats-row">
+                <div class="stat-card">
+                    <h3 id="totalPortfolios">0</h3>
+                    <p>Portfolio Items</p>
+                </div>
+                <div class="stat-card">
+                    <h3>2.5K</h3>
+                    <p>Total Likes</p>
+                </div>
+                <div class="stat-card">
+                    <h3>15.8K</h3>
+                    <p>Total Views</p>
+                </div>
+                <div class="stat-card">
+                    <h3>48</h3>
+                    <p>Messages</p>
+                </div>
+            </div>
+
+            <!-- Main Layout -->
+            <div class="admin-layout">
+                <!-- Portfolio Section -->
+                <div class="panel">
+                    <div class="panel-header">
+                        <h2><i class="fas fa-images"></i> Portfolio Items</h2>
+                        <button class="refresh-btn" onclick="getPortfolioData()">
+                            <i class="fas fa-sync-alt"></i> Refresh
+                        </button>
+                    </div>
+                    <div class="portfolio-grid" id="portfolioGrid">
+                        <div class="empty-state">
+                            <i class="fas fa-spinner fa-spin"></i>
+                            <h3>Loading...</h3>
+                            <p>Fetching your portfolio items</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Section -->
+                <div class="panel form-panel">
+                    <div class="panel-header">
+                        <h2><i class="fas fa-plus"></i> Add New Item</h2>
+                    </div>
+                    <form class="admin-form" id="portfolioForm">
+                        <div class="form-group">
+                            <label><i class="fas fa-heading"></i> Title</label>
+                            <input type="text" id="title" placeholder="Portfolio title" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label><i class="fas fa-folder"></i> Category</label>
+                            <select id="category" required>
+                                <option value="">Select category</option>
+                                <option value="wedding">Wedding</option>
+                                <option value="portrait">Portrait</option>
+                                <option value="event">Event</option>
+                                <option value="nature">Nature</option>
+                                <option value="commercial">Commercial</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label><i class="fas fa-align-left"></i> Description</label>
+                            <textarea id="description" placeholder="Brief description..." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label><i class="fas fa-image"></i> Image URL</label>
+                            <input type="url" id="image_url" placeholder="https://..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label><i class="fas fa-photo-video"></i> Thumbnail URL</label>
+                            <input type="url" id="thumbnail_url" placeholder="https://... (optional)">
+                        </div>
+
+                        <div class="form-group">
+                            <label><i class="fas fa-calendar"></i> Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            <i class="fas fa-plus"></i> Add Portfolio
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="flex flex-col justify-center items-center gap-8 ">
+                <h1 class="text-3xl text-white font-bold">Add Experience</h1>
+                <form action="" id="experienceForm" class="flex flex-col gap-4">
+                    <div class="flex flex-col gap-4 text-xl font-medium mb-4 text-white">
+                        <label for="title">title:</label>
+                        <input type="text" id="exp-title" class="bg-white py-2 px-4 shadow-md focus:ring-0 text-black">
+                    </div>
+                    <div class="flex flex-col gap-4 text-xl font-medium mb-4 text-white">
+                        <label for="time_range">Time Range:</label>
+                        <input type="text" id="time_range" class="bg-white py-2 px-4 focus:ring-0 text-black">
+                    </div>
+                    <div class="flex flex-col gap-4 text-xl font-medium mb-4 text-white">
+                        <label for="description">description:</label>
+                        <input type="text" id="exp-description" class="bg-white py-2 px-4 focus:ring-0 text-black">
+                    </div>
+                    <button type="submit" class="text-white py-4 px-4 bg-orange-400 w-40 rounded-md shadow-md h-11 hover:bg-orange-600 cursor-pointer">Add Experience</button>
+                </form>
+            </div>
+
+            <div class="experience-grid">
+
+            </div>
+
+            <!-- Footer -->
+            <div class="admin-footer">
+                <p>&copy; 2026 Boundless Moments</p>
+                <p>Admin Dashboard</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+        // =============================================
+        // Configuration
+        // =============================================
+        const API_BASE_URL = 'http://localhost:3000/api';
+        const portfolioGrid = document.getElementById('portfolioGrid');
+        const experienceForm = document.getElementById('experienceForm');
+
+        // =============================================
+        // Toast Notification
+        // =============================================
+        function showToast(message, type = 'success') {
+            // Remove existing toast
+            const existing = document.querySelector('.toast');
+            if (existing) existing.remove();
+
+            const toast = document.createElement('div');
+            toast.className = `toast toast-${type}`;
+            toast.innerHTML = `
+                <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i>
+                <span>${message}</span>
+            `;
+            document.body.appendChild(toast);
+
+            setTimeout(() => toast.classList.add('show'), 50);
+            setTimeout(() => {
+                toast.classList.remove('show');
+                setTimeout(() => toast.remove(), 400);
+            }, 3000);
+        }
+
+        // =============================================
+        // Format Date
+        // =============================================
+        function formatDate(dateString) {
+            if (!dateString) return 'N/A';
+            const options = { year: 'numeric', month: 'short', day: 'numeric' };
+            return new Date(dateString).toLocaleDateString('en-US', options);
+        }
+
+        // =============================================
+        // Get Portfolio Data
+        // =============================================
+        const getPortfolioData = async () => {
+            try {
+                portfolioGrid.innerHTML = `
+                    <div class="empty-state">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <h3>Loading...</h3>
+                        <p>Fetching your portfolio items</p>
+                    </div>
+                `;
+
+                const response = await fetch(`${API_BASE_URL}/portfolio`);
+                const data = await response.json();
+
+                // Update stats
+                document.getElementById('totalPortfolios').textContent = data.length || 0;
+
+                if (!data || data.length === 0) {
+                    portfolioGrid.innerHTML = `
+                        <div class="empty-state">
+                            <i class="fas fa-images"></i>
+                            <h3>No Portfolio Items</h3>
+                            <p>Add your first item using the form</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                portfolioGrid.innerHTML = data.map(item => `
+                    <div class="portfolio-card" data-id="${item.id}">
+                        <div class="card-image">
+                            <img src="${item.image_url}" alt="${item.title}" onerror="this.src='https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=400'">
+                            <span class="category-badge">${item.category || 'General'}</span>
+                        </div>
+                        <div class="card-body">
+                            <h4>${item.title}</h4>
+                            <p>${item.description || 'No description'}</p>
+                            <div class="card-footer">
+                                <span class="card-date">
+                                    <i class="far fa-calendar-alt"></i>
+                                    ${formatDate(item.date)}
+                                </span>
+                                <div class="card-actions">
+                                    <button class="btn-action-edit" onclick="editPortfolio(${item.id})" title="Edit">
+                                        <i class="fas fa-pen"></i>
+                                    </button>
+                                    <button class="btn-action-delete" onclick="deletePortfolio(${item.id})" title="Delete">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+
+            } catch (error) {
+                console.error("Error fetching portfolio:", error);
+                portfolioGrid.innerHTML = `
+                    <div class="empty-state">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h3>Connection Error</h3>
+                        <p>Check if the server is running</p>
+                    </div>
+                `;
+            }
+        };
+        const timelineData = document.getElementsByClassName('experience-grid')[0];
+        const getExperienceData = async () => {
+            try {
+                const experience = await fetch('http://localhost:3000/api/experience');
+                const data = await experience.json();
+                console.log("experience data ", data);
+                timelineData.innerHTML += data.data.map((item) => {
+                    return `  <div class="portfolio-card" data-id="${item.id}">
+                       
+                        <div class="card-body">
+                            <h4>${item.title}</h4>
+                            <p>${item.description || 'No description'}</p>
+                            <div class="card-footer">
+                                <span class="card-date">
+                                    <i class="far fa-calendar-alt"></i>
+                                    ${formatDate(item.time_range)}
+                                </span>
+                                <div class="card-actions">
+                                    <button class="btn-action-edit" onclick="editPortfolio(${item.id})" title="Edit">
+                                        <i class="fas fa-pen"></i>
+                                    </button>
+                                    <button class="btn-action-delete" onclick="deletePortfolio(${item.id})" title="Delete">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>`;
+                }).join('');
+
+            } catch (error) {
+                console.log("error occurred while fetching experience data from server ", error);
+            }
+        }
+
+        getExperienceData();
+
+        document.getElementById('experienceForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            // const titleTag = document.getElementById('title')
+            const title = document.getElementById('exp-title').value;
+            console.log("title: ", title)
+            const time_range = document.getElementById('time_range').value;
+            const description = document.getElementById('exp-description').value;
+            console.log("title , time_range, description ", title, time_range, description)
+            try {
+                const response = await fetch('http://localhost:3000/api/experience', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ title, time_range, description })
+                });
+                console.log("response of experience ", response)
+                const data = await response.json();
+                if (response.ok) {
+                    showToast('Experience added successfully', 'success');
+                    experienceForm.reset();
+                    timelineData.innerHTML = '';
+                    getExperienceData();
+                } else {
+                    throw new Error(data.message || 'Failed to add experience');
+                }
+            } catch (error) {
+                console.error("Error adding experience:", error);
+                showToast(error.message || 'Failed to add experience', 'error');
+            }
+        });
+
+        // =============================================
+        // Create Portfolio
+        // =============================================
+        document.getElementById('portfolioForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const submitBtn = document.getElementById('submitBtn');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<span class="loading-spinner"></span> Adding...';
+            submitBtn.disabled = true;
+
+            try {
+                const formData = {
+                    title: document.getElementById('title').value,
+                    category: document.getElementById('category').value,
+                    description: document.getElementById('description').value,
+                    date: document.getElementById('date').value,
+                    image_url: document.getElementById('image_url').value,
+                    thumbnail_url: document.getElementById('thumbnail_url').value || document.getElementById('image_url').value
+                };
+
+                const response = await fetch(`${API_BASE_URL}/portfolio`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    showToast('Portfolio item added!', 'success');
+                    document.getElementById('portfolioForm').reset();
+                    getPortfolioData();
+                } else {
+                    throw new Error(data.message || 'Failed to add item');
+                }
+
+            } catch (error) {
+                console.error("Error:", error);
+                showToast(error.message || 'Failed to add item', 'error');
+            } finally {
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }
+        });
+
+        // =============================================
+        // Delete Portfolio
+        // =============================================
+        const deletePortfolio = async (id) => {
+            if (!confirm('Delete this item?')) return;
+
+            try {
+                const response = await fetch(`${API_BASE_URL}/portfolio/${id}`, {
+                    method: 'DELETE'
+                });
+
+                if (response.ok) {
+                    showToast('Item deleted', 'success');
+                    getPortfolioData();
+                } else {
+                    throw new Error('Delete failed');
+                }
+            } catch (error) {
+                showToast('Failed to delete', 'error');
+            }
+        };
+
+        // =============================================
+        // Edit Portfolio
+        // =============================================
+        const editPortfolio = (id) => {
+            showToast('Edit feature coming soon', 'success');
+        };
+
+        // =============================================
+        // Mobile Navigation
+        // =============================================
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        if (hamburger) {
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+        }
+
+        // =============================================
+        // Initialize
+        // =============================================
+        document.addEventListener('DOMContentLoaded', getPortfolioData);
+    </script>
+</body>
+
+</html>

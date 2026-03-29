@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boundless Moments | Professional Photography</title>
+    <link rel="stylesheet" href="Photography.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-camera-retro"></i>
+                <span>Boundless Moments</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#admin" class="admin-link">Admin</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Boundless Moments</h1>
+            <p class="tagline">Capturing Life's Most Precious Moments</p>
+            <p class="hero-description">Professional photography services for weddings, events, portraits, and more. Let us tell your story through our lens.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary">View Our Work</a>
+                <a href="#contact" class="btn btn-secondary">Book a Session</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Us</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=600" alt="Photography Team">
+                </div>
+                <div class="about-text">
+                    <h3>We Are Boundless Moments</h3>
+                    <p>We are a team of passionate photographers with years of experience in capturing life's most beautiful moments. Our journey began with a simple love for photography, and today, we've grown into a full-service photography studio.</p>
+                    <p>From intimate weddings to grand corporate events, from candid portraits to stunning landscapes, we bring creativity, professionalism, and a keen eye for detail to every project.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">8+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Awards Won</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Portfolio</h2>
+                <div class="underline"></div>
+                <p>Explore our diverse collection of photography projects</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+                <button class="filter-btn" data-filter="portrait">Portrait</button>
+                <button class="filter-btn" data-filter="event">Events</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Portfolio items loaded dynamically from API via photography.js -->
+                <!-- Fallback static items shown if API unavailable -->
+                
+                <!-- Wedding Photography -->
+                <div class="portfolio-item" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400" alt="Wedding Photography">
+                    <div class="portfolio-overlay">
+                        <h4>Sarah & John's Wedding</h4>
+                        <p>Wedding Photography</p>
+                        <span class="portfolio-date">June 2025</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=400" alt="Beach Wedding">
+                    <div class="portfolio-overlay">
+                        <h4>Beach Wedding Ceremony</h4>
+                        <p>Wedding Photography</p>
+                        <span class="portfolio-date">May 2025</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="wedding">
+                    <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=400" alt="Garden Wedding">
+                    <div class="portfolio-overlay">
+                        <h4>Garden Wedding</h4>
+                        <p>Wedding Photography</p>
+                        <span class="portfolio-date">April 2025</span>
+                    </div>
+                </div>
+
+                <!-- Portrait Photography -->
+                <div class="portfolio-item" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400" alt="Studio Portraits">
+                    <div class="portfolio-overlay">
+                        <h4>Studio Portraits</h4>
+                        <p>Portrait Photography</p>
+                        <span class="portfolio-date">June 2025</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Executive Headshots">
+                    <div class="portfolio-overlay">
+                        <h4>Executive Headshots</h4>
+                        <p>Portrait Photography</p>
+                        <span class="portfolio-date">May 2025</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400" alt="Fashion Portrait">
+                    <div class="portfolio-overlay">
+                        <h4>Fashion Portrait</h4>
+                        <p>Portrait Photography</p>
+                        <span class="portfolio-date">March 2025</span>
+                    </div>
+                </div>
+
+                <!-- Event Photography -->
+                <div class="portfolio-item" data-category="event">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400" alt="Tech Summit">
+                    <div class="portfolio-overlay">
+                        <h4>Tech Summit 2025</h4>
+                        <p>Event Photography</p>
+                        <span class="portfolio-date">June 2025</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="event">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=400" alt="Concert Event">
+                    <div class="portfolio-overlay">
+                        <h4>Music Festival</h4>
+                        <p>Event Photography</p>
+                        <span class="portfolio-date">April 2025</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="event">
+                    <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=400" alt="Gala Night">
+                    <div class="portfolio-overlay">
+                        <h4>Annual Gala Night</h4>
+                        <p>Event Photography</p>
+                        <span class="portfolio-date">February 2025</span>
+                    </div>
+                </div>
+
+                <!-- Nature Photography -->
+                <div class="portfolio-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" alt="Mountain Sunrise">
+                    <div class="portfolio-overlay">
+                        <h4>Mountain Sunrise</h4>
+                        <p>Nature Photography</p>
+                        <span class="portfolio-date">June 2025</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=400" alt="Waterfall">
+                    <div class="portfolio-overlay">
+                        <h4>Hidden Waterfall</h4>
+                        <p>Nature Photography</p>
+                        <span class="portfolio-date">May 2025</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400" alt="Forest Path">
+                    <div class="portfolio-overlay">
+                        <h4>Forest Serenity</h4>
+                        <p>Nature Photography</p>
+                        <span class="portfolio-date">March 2025</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Photo Gallery</h2>
+                <div class="underline"></div>
+                <p>Browse through our best captured moments</p>
+            </div>
+            <div class="gallery-controls">
+                <div class="gallery-filters">
+                    <select id="gallerySort" class="gallery-select">
+                        <option value="latest">Latest First</option>
+                        <option value="oldest">Oldest First</option>
+                        <option value="popular">Most Popular</option>
+                    </select>
+                    <select id="galleryCategory" class="gallery-select">
+                        <option value="all">All Categories</option>
+                        <option value="wedding">Wedding</option>
+                        <option value="portrait">Portrait</option>
+                        <option value="event">Events</option>
+                        <option value="nature">Nature</option>
+                        <option value="commercial">Commercial</option>
+                    </select>
+                </div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600" alt="Nature">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600" alt="Wedding">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600" alt="Portrait">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600" alt="Event">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600" alt="Nature">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=600" alt="Portrait">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600" alt="Wedding">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?w=600" alt="Nature">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-nav">
+            <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2>Experience</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="experience-content">
+                <!-- Resume Section -->
+                <div class="resume-section">
+                    <h3><i class="fas fa-briefcase"></i> Professional Experience</h3>
+                    <div class="timeline">
+                        
+                    </div>
+                </div>
+
+                <!-- Awards Section -->
+                <div class="awards-section">
+                    <h3><i class="fas fa-trophy"></i> Awards & Recognition</h3>
+                    <div class="awards-grid">
+                        <div class="award-item">
+                            <div class="award-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <h4>Best Wedding Photographer</h4>
+                            <p>Photography Excellence Awards 2024</p>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h4>Creative Portrait Award</h4>
+                            <p>National Photography Society 2023</p>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <h4>Top 50 Photographers</h4>
+                            <p>Photography Magazine 2022</p>
+                        </div>
+                        <div class="award-item">
+                            <div class="award-icon">
+                                <i class="fas fa-crown"></i>
+                            </div>
+                            <h4>Excellence in Event Coverage</h4>
+                            <p>Event Photographers Guild 2021</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Wedding Photography</h3>
+                    <p>Capturing your special day with elegance and emotion. Full-day coverage, engagement shoots, and beautifully edited albums.</p>
+                    <span class="service-price">Starting at $2,500</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h3>Portrait Sessions</h3>
+                    <p>Professional portraits for individuals, families, and corporate headshots. Studio or location-based shoots available.</p>
+                    <span class="service-price">Starting at $300</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Event Coverage</h3>
+                    <p>Corporate events, parties, conferences, and special occasions documented with a professional touch.</p>
+                    <span class="service-price">Starting at $800</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Commercial Photography</h3>
+                    <p>Product photography, brand shoots, and marketing materials that make your business stand out.</p>
+                    <span class="service-price">Starting at $500</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Client Testimonials</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Boundless Moments captured our wedding day perfectly! Every photo tells a story, and we couldn't be happier with the results."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100" alt="Client">
+                        <div>
+                            <h4>Emily Johnson</h4>
+                            <span>Wedding Client</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Professional, creative, and incredibly talented. Our corporate event photos exceeded all expectations!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="Client">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <span>Corporate Client</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The family portraits they took are now treasured memories. Their attention to detail is remarkable!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=100" alt="Client">
+                        <div>
+                            <h4>Sarah Williams</h4>
+                            <span>Portrait Client</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <div class="underline"></div>
+                <p>Ready to book a session? Have questions? We'd love to hear from you!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Our Studio</h4>
+                            <p>123 Photography Lane, Creative District<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@boundlessmoments.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service Interested In</label>
+                                <select id="service" name="service">
+                                    <option value="">Select a service</option>
+                                    <option value="wedding">Wedding Photography</option>
+                                    <option value="portrait">Portrait Session</option>
+                                    <option value="event">Event Coverage</option>
+                                    <option value="commercial">Commercial Photography</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" name="date">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Tell us about your project or inquiry..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Panel Section -->
+    <section id="admin" class="admin-panel">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-lock"></i> Admin Panel</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="admin-login" id="adminLogin">
+                <form id="loginForm">
+                    <h3>Admin Login</h3>
+                    <div class="form-group">
+                        <label for="adminUsername">Username</label>
+                        <input type="text" id="adminUsername" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="adminPassword">Password</label>
+                        <input type="password" id="adminPassword" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="btn">Login</button>
+                </form>
+            </div>
+            <div class="admin-dashboard" id="adminDashboard" style="display: none;">
+                <div class="admin-header">
+                    <h3>Welcome, Admin</h3>
+                    <button class="btn btn-secondary" id="logoutBtn">Logout</button>
+                </div>
+                <div class="admin-tabs">
+                    <button class="admin-tab active" data-tab="messages">
+                        <i class="fas fa-envelope"></i> Messages
+                    </button>
+                    <button class="admin-tab" data-tab="portfolio-manage">
+                        <i class="fas fa-images"></i> Manage Portfolio
+                    </button>
+                    <button class="admin-tab" data-tab="settings">
+                        <i class="fas fa-cog"></i> Settings
+                    </button>
+                </div>
+                <div class="admin-content">
+                    <!-- Messages Tab -->
+                    <div class="tab-content active" id="messages">
+                        <h4>Client Messages</h4>
+                        <div class="messages-list">
+                            <div class="message-item">
+                                <div class="message-header">
+                                    <span class="message-sender">John Doe</span>
+                                    <span class="message-date">Jan 25, 2026</span>
+                                </div>
+                                <p class="message-subject">Wedding Photography Inquiry</p>
+                                <p class="message-preview">Hi, I'm interested in booking your services for my wedding on March 15th...</p>
+                                <div class="message-actions">
+                                    <button class="btn-small btn-view">View</button>
+                                    <button class="btn-small btn-reply">Reply</button>
+                                    <button class="btn-small btn-delete">Delete</button>
+                                </div>
+                            </div>
+                            <div class="message-item">
+                                <div class="message-header">
+                                    <span class="message-sender">Jane Smith</span>
+                                    <span class="message-date">Jan 24, 2026</span>
+                                </div>
+                                <p class="message-subject">Corporate Event Coverage</p>
+                                <p class="message-preview">Our company is hosting an annual gala and we need professional photography...</p>
+                                <div class="message-actions">
+                                    <button class="btn-small btn-view">View</button>
+                                    <button class="btn-small btn-reply">Reply</button>
+                                    <button class="btn-small btn-delete">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Portfolio Management Tab -->
+                    <div class="tab-content" id="portfolio-manage">
+                        <h4>Manage Portfolio Items</h4>
+                        <button class="btn btn-primary" id="addPortfolioBtn">
+                            <i class="fas fa-plus"></i> Add New Item
+                        </button>
+                        <div class="portfolio-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Image</th>
+                                        <th>Title</th>
+                                        <th>Category</th>
+                                        <th>Date</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=50" alt=""></td>
+                                        <td>Sarah & John's Wedding</td>
+                                        <td>Wedding</td>
+                                        <td>June 2025</td>
+                                        <td>
+                                            <button class="btn-icon"><i class="fas fa-edit"></i></button>
+                                            <button class="btn-icon btn-danger"><i class="fas fa-trash"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=50" alt=""></td>
+                                        <td>Studio Portraits</td>
+                                        <td>Portrait</td>
+                                        <td>May 2025</td>
+                                        <td>
+                                            <button class="btn-icon"><i class="fas fa-edit"></i></button>
+                                            <button class="btn-icon btn-danger"><i class="fas fa-trash"></i></button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <!-- Settings Tab -->
+                    <div class="tab-content" id="settings">
+                        <h4>Website Settings</h4>
+                        <form class="settings-form">
+                            <div class="form-group">
+                                <label>Site Title</label>
+                                <input type="text" value="Boundless Moments">
+                            </div>
+                            <div class="form-group">
+                                <label>Contact Email</label>
+                                <input type="email" value="hello@boundlessmoments.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="text" value="+1 (555) 123-4567">
+                            </div>
+                            <div class="form-group">
+                                <label>Address</label>
+                                <textarea rows="3">Lalitpur, Nepal</textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Save Changes</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-camera-retro"></i> Boundless Moments</h3>
+                    <p>Professional photography services capturing life's most precious moments with creativity and passion.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Wedding Photography</a></li>
+                        <li><a href="#">Portrait Sessions</a></li>
+                        <li><a href="#">Event Coverage</a></li>
+                        <li><a href="#">Commercial Photography</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to receive updates and exclusive offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Boundless Moments. All Rights Reserved.</p>
+                <p>Developed by Web Technology Services Pvt. Ltd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /**
+         * Boundless Moments Photography Portfolio
+         * Frontend JavaScript with API Integration
+         * @version 2.0.0
+         */
+
+        // =============================================
+        // Configuration
+        // =============================================
+        const API_BASE_URL = 'http://localhost:3000/api';
+        let isAuthenticated = false;
+        let currentUser = null;
+
+        // =============================================
+        // Utility Functions
+        // =============================================
+        const api = {
+            async get(endpoint) {
+                try {
+                    const response = await fetch(`${API_BASE_URL}${endpoint}`, {
+                        credentials: 'include'
+                    });
+                    return await response.json();
+                } catch (error) {
+                    console.error('API GET Error:', error);
+                    return { success: false, message: 'Network error' };
+                }
+            },
+
+            async post(endpoint, data) {
+                try {
+                    const response = await fetch(`${API_BASE_URL}${endpoint}`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        credentials: 'include',
+                        body: JSON.stringify(data)
+                    });
+                    return await response.json();
+                } catch (error) {
+                    console.error('API POST Error:', error);
+                    return { success: false, message: 'Network error' };
+                }
+            },
+
+            async put(endpoint, data) {
+                try {
+                    const response = await fetch(`${API_BASE_URL}${endpoint}`, {
+                        method: 'PUT',
+                        headers: { 'Content-Type': 'application/json' },
+                        credentials: 'include',
+                        body: JSON.stringify(data)
+                    });
+                    return await response.json();
+                } catch (error) {
+                    console.error('API PUT Error:', error);
+                    return { success: false, message: 'Network error' };
+                }
+            },
+
+            async delete(endpoint) {
+                try {
+                    const response = await fetch(`${API_BASE_URL}${endpoint}`, {
+                        method: 'DELETE',
+                        credentials: 'include'
+                    });
+                    return await response.json();
+                } catch (error) {
+                    console.error('API DELETE Error:', error);
+                    return { success: false, message: 'Network error' };
+                }
+            },
+
+            async patch(endpoint, data) {
+                try {
+                    const response = await fetch(`${API_BASE_URL}${endpoint}`, {
+                        method: 'PATCH',
+                        headers: { 'Content-Type': 'application/json' },
+                        credentials: 'include',
+                        body: JSON.stringify(data)
+                    });
+                    return await response.json();
+                } catch (error) {
+                    console.error('API PATCH Error:', error);
+                    return { success: false, message: 'Network error' };
+                }
+            }
+        };
+
+        // Show notification
+        function showNotification(message, type = 'success') {
+            const notification = document.createElement('div');
+            notification.className = `notification notification-${type}`;
+            notification.innerHTML = `
+                <i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'exclamation-circle' : 'info-circle'}"></i>
+                <span>${message}</span>
+            `;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => notification.classList.add('show'), 100);
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => notification.remove(), 300);
+            }, 3000);
+        }
+
+        // Format date
+        function formatDate(dateString) {
+            const options = { year: 'numeric', month: 'long', day: 'numeric' };
+            return new Date(dateString).toLocaleDateString('en-US', options);
+        }
+
+        // =============================================
+        // Mobile Navigation Toggle
+        // =============================================
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // =============================================
+        // Navbar Scroll Effect
+        // =============================================
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // =============================================
+        // Smooth Scrolling
+        // =============================================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    navLinks.classList.remove('active');
+                    hamburger.classList.remove('active');
+                }
+            });
+        });
+
+        // =============================================
+        // Portfolio Section
+        // =============================================
+        const portfolioGrid = document.querySelector('.portfolio-grid');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        let portfolioData = [];
+
+        async function loadPortfolio() {
+            const result = await api.get('/portfolio');
+            if (result.success) {
+                portfolioData = result.data;
+                renderPortfolio(portfolioData);
+            }
+        }
+
+        function renderPortfolio(items) {
+            if (!portfolioGrid) return;
+            
+            portfolioGrid.innerHTML = items.map(item => `
+                <div class="portfolio-item" data-category="${item.category}" data-id="${item.id}">
+                    <img src="${item.image_url}" alt="${item.title}" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h4>${item.title}</h4>
+                        <p>${item.category.charAt(0).toUpperCase() + item.category.slice(1)} Photography</p>
+                        <span class="portfolio-date">${item.project_date ? formatDate(item.project_date) : ''}</span>
+                        ${item.location ? `<span class="portfolio-location"><i class="fas fa-map-marker-alt"></i> ${item.location}</span>` : ''}
+                    </div>
+                </div>
+            `).join('');
+
+            // Re-apply observers
+            document.querySelectorAll('.portfolio-item').forEach(el => observer.observe(el));
+        }
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                const filter = btn.dataset.filter;
+                const filteredItems = filter === 'all' 
+                    ? portfolioData 
+                    : portfolioData.filter(item => item.category === filter);
+                renderPortfolio(filteredItems);
+            });
+        });
+
+        // =============================================
+        // Gallery Section with Lightbox
+        // =============================================
+        const galleryGrid = document.querySelector('.gallery-grid');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        let galleryData = [];
+        let currentImageIndex = 0;
+
+        async function loadGallery() {
+            const result = await api.get('/gallery');
+            if (result.success) {
+                galleryData = result.data;
+                renderGallery(galleryData);
+            }
+        }
+
+        function renderGallery(items) {
+            if (!galleryGrid) return;
+            
+            galleryGrid.innerHTML = items.map((item, index) => `
+                <div class="gallery-item" data-index="${index}" data-id="${item.id}">
+                    <img src="${item.image_url}" alt="${item.alt_text || item.title || 'Gallery Image'}" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+            `).join('');
+
+            // Add click handlers
+            document.querySelectorAll('.gallery-item').forEach((item, index) => {
+                item.addEventListener('click', () => openLightbox(index));
+            });
+
+            // Re-apply observers
+            document.querySelectorAll('.gallery-item').forEach(el => observer.observe(el));
+        }
+
+        function openLightbox(index) {
+            currentImageIndex = index;
+            lightboxImg.src = galleryData[currentImageIndex].image_url;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        document.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+
+        document.querySelector('.lightbox-prev').addEventListener('click', () => {
+            currentImageIndex = (currentImageIndex - 1 + galleryData.length) % galleryData.length;
+            lightboxImg.src = galleryData[currentImageIndex].image_url;
+        });
+
+        document.querySelector('.lightbox-next').addEventListener('click', () => {
+            currentImageIndex = (currentImageIndex + 1) % galleryData.length;
+            lightboxImg.src = galleryData[currentImageIndex].image_url;
+        });
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') {
+                currentImageIndex = (currentImageIndex - 1 + galleryData.length) % galleryData.length;
+                lightboxImg.src = galleryData[currentImageIndex].image_url;
+            }
+            if (e.key === 'ArrowRight') {
+                currentImageIndex = (currentImageIndex + 1) % galleryData.length;
+                lightboxImg.src = galleryData[currentImageIndex].image_url;
+            }
+        });
+
+        // Gallery filters
+        const gallerySort = document.getElementById('gallerySort');
+        const galleryCategory = document.getElementById('galleryCategory');
+
+        if (gallerySort) {
+            gallerySort.addEventListener('change', async () => {
+                const result = await api.get(`/gallery?sort=${gallerySort.value}&category=${galleryCategory.value}`);
+                if (result.success) {
+                    galleryData = result.data;
+                    renderGallery(galleryData);
+                }
+            });
+        }
+
+        if (galleryCategory) {
+            galleryCategory.addEventListener('change', async () => {
+                const result = await api.get(`/gallery?sort=${gallerySort.value}&category=${galleryCategory.value}`);
+                if (result.success) {
+                    galleryData = result.data;
+                    renderGallery(galleryData);
+                }
+            });
+        }
+
+        // =============================================
+        // Contact Form with API
+        // =============================================
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+            submitBtn.disabled = true;
+
+            const formData = {
+                sender_name: document.getElementById('name').value,
+                sender_email: document.getElementById('email').value,
+                sender_phone: document.getElementById('phone').value,
+                service_type: document.getElementById('service').value,
+                preferred_date: document.getElementById('date').value,
+                subject: `Inquiry from ${document.getElementById('name').value}`,
+                message: document.getElementById('message').value
+            };
+
+            const result = await api.post('/messages', formData);
+            
+            submitBtn.innerHTML = originalText;
+            submitBtn.disabled = false;
+
+            if (result.success) {
+                showNotification('Thank you! Your message has been sent successfully.', 'success');
+                contactForm.reset();
+            } else {
+                showNotification(result.message || 'Failed to send message. Please try again.', 'error');
+            }
+        });
+
+        // =============================================
+        // Admin Panel with API Integration
+        // =============================================
+        const adminLogin = document.getElementById('adminLogin');
+        const adminDashboard = document.getElementById('adminDashboard');
+        const loginForm = document.getElementById('loginForm');
+        const logoutBtn = document.getElementById('logoutBtn');
+
+        // Check auth status on load
+        async function checkAuthStatus() {
+            const result = await api.get('/auth/check');
+            if (result.success && result.authenticated) {
+                isAuthenticated = true;
+                currentUser = result.user;
+                showAdminDashboard();
+            }
+        }
+
+        // Login handler
+        loginForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const submitBtn = loginForm.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Logging in...';
+            submitBtn.disabled = true;
+
+            const result = await api.post('/auth/login', {
+                username: document.getElementById('adminUsername').value,
+                password: document.getElementById('adminPassword').value
+            });
+
+            submitBtn.innerHTML = originalText;
+            submitBtn.disabled = false;
+
+            if (result.success) {
+                isAuthenticated = true;
+                currentUser = result.user;
+                showNotification('Login successful!', 'success');
+                showAdminDashboard();
+            } else {
+                showNotification(result.message || 'Invalid credentials', 'error');
+            }
+        });
+
+        // Logout handler
+        logoutBtn.addEventListener('click', async () => {
+            const result = await api.post('/auth/logout', {});
+            isAuthenticated = false;
+            currentUser = null;
+            adminDashboard.style.display = 'none';
+            adminLogin.style.display = 'block';
+            loginForm.reset();
+            showNotification('Logged out successfully', 'success');
+        });
+
+        function showAdminDashboard() {
+            adminLogin.style.display = 'none';
+            adminDashboard.style.display = 'block';
+            document.querySelector('.admin-header h3').textContent = `Welcome, ${currentUser?.fullName || currentUser?.username || 'Admin'}`;
+            loadAdminMessages();
+            loadAdminPortfolio();
+            loadAdminSettings();
+        }
+
+        // =============================================
+        // Admin Messages Management
+        // =============================================
+        async function loadAdminMessages() {
+            const result = await api.get('/messages');
+            if (result.success) {
+                renderAdminMessages(result.data, result.counts);
+            }
+        }
+
+        function renderAdminMessages(messages, counts) {
+            const messagesList = document.querySelector('.messages-list');
+            if (!messagesList) return;
+
+            // Update counts badge
+            const unreadBadge = document.querySelector('.admin-tab[data-tab="messages"]');
+            if (unreadBadge && counts.unread > 0) {
+                unreadBadge.innerHTML = `<i class="fas fa-envelope"></i> Messages <span class="badge">${counts.unread}</span>`;
+            }
+
+            messagesList.innerHTML = messages.length ? messages.map(msg => `
+                <div class="message-item ${msg.status === 'unread' ? 'unread' : ''}" data-id="${msg.id}">
+                    <div class="message-header">
+                        <span class="message-sender">
+                            ${msg.is_starred ? '<i class="fas fa-star starred"></i>' : ''}
+                            ${msg.sender_name}
+                        </span>
+                        <span class="message-date">${formatDate(msg.created_at)}</span>
+                    </div>
+                    <p class="message-subject">${msg.subject || msg.service_type || 'General Inquiry'}</p>
+                    <p class="message-preview">${msg.message.substring(0, 150)}${msg.message.length > 150 ? '...' : ''}</p>
+                    <div class="message-meta">
+                        <span class="message-email"><i class="fas fa-envelope"></i> ${msg.sender_email}</span>
+                        ${msg.sender_phone ? `<span class="message-phone"><i class="fas fa-phone"></i> ${msg.sender_phone}</span>` : ''}
+                    </div>
+                    <div class="message-actions">
+                        <button class="btn-small btn-view" onclick="viewMessage(${msg.id})">
+                            <i class="fas fa-eye"></i> View
+                        </button>
+                        <button class="btn-small btn-star" onclick="toggleStar(${msg.id})">
+                            <i class="fas fa-star"></i> ${msg.is_starred ? 'Unstar' : 'Star'}
+                        </button>
+                        <button class="btn-small btn-delete" onclick="deleteMessage(${msg.id})">
+                            <i class="fas fa-trash"></i> Delete
+                        </button>
+                    </div>
+                </div>
+            `).join('') : '<p class="no-data">No messages yet.</p>';
+        }
+
+        async function viewMessage(id) {
+            const result = await api.get(`/messages/${id}`);
+            if (result.success) {
+                const msg = result.data;
+                alert(`From: ${msg.sender_name}\nEmail: ${msg.sender_email}\nPhone: ${msg.sender_phone || 'N/A'}\nService: ${msg.service_type || 'N/A'}\nDate: ${msg.preferred_date || 'N/A'}\n\nMessage:\n${msg.message}`);
+                loadAdminMessages();
+            }
+        }
+
+        async function toggleStar(id) {
+            const result = await api.patch(`/messages/${id}/star`, {});
+            if (result.success) {
+                loadAdminMessages();
+            }
+        }
+
+        async function deleteMessage(id) {
+            if (!confirm('Are you sure you want to delete this message?')) return;
+            const result = await api.delete(`/messages/${id}`);
+            if (result.success) {
+                showNotification('Message deleted', 'success');
+                loadAdminMessages();
+            } else {
+                showNotification('Failed to delete message', 'error');
+            }
+        }
+
+        // =============================================
+        // Admin Portfolio Management
+        // =============================================
+        async function loadAdminPortfolio() {
+            const result = await api.get('/portfolio');
+            if (result.success) {
+                renderAdminPortfolio(result.data);
+            }
+        }
+
+        function renderAdminPortfolio(items) {
+            const tbody = document.querySelector('.portfolio-table tbody');
+            if (!tbody) return;
+
+            tbody.innerHTML = items.map(item => `
+                <tr data-id="${item.id}">
+                    <td><img src="${item.image_url}" alt="${item.title}" style="width:60px;height:40px;object-fit:cover;border-radius:5px;"></td>
+                    <td>${item.title}</td>
+                    <td>${item.category}</td>
+                    <td>${item.project_date ? formatDate(item.project_date) : 'N/A'}</td>
+                    <td>
+                        <button class="btn-icon" onclick="editPortfolioItem(${item.id})" title="Edit">
+                            <i class="fas fa-edit"></i>
+                        </button>
+                        <button class="btn-icon btn-danger" onclick="deletePortfolioItem(${item.id})" title="Delete">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        async function deletePortfolioItem(id) {
+            if (!confirm('Are you sure you want to delete this portfolio item?')) return;
+            const result = await api.delete(`/portfolio/${id}`);
+            if (result.success) {
+                showNotification('Portfolio item deleted', 'success');
+                loadAdminPortfolio();
+                loadPortfolio();
+            } else {
+                showNotification('Failed to delete item', 'error');
+            }
+        }
+
+        function editPortfolioItem(id) {
+            // Simple edit prompt (you can replace with modal)
+            const newTitle = prompt('Enter new title:');
+            if (newTitle) {
+                api.put(`/portfolio/${id}`, { title: newTitle }).then(result => {
+                    if (result.success) {
+                        showNotification('Portfolio item updated', 'success');
+                        loadAdminPortfolio();
+                        loadPortfolio();
+                    }
+                });
+            }
+        }
+
+        // Add new portfolio item
+        const addPortfolioBtn = document.getElementById('addPortfolioBtn');
+        if (addPortfolioBtn) {
+            addPortfolioBtn.addEventListener('click', () => {
+                const title = prompt('Enter title:');
+                const category = prompt('Enter category (wedding, portrait, event, nature):');
+                const imageUrl = prompt('Enter image URL:');
+                
+                if (title && category && imageUrl) {
+                    api.post('/portfolio', {
+                        title,
+                        category,
+                        image_url: imageUrl
+                    }).then(result => {
+                        if (result.success) {
+                            showNotification('Portfolio item added', 'success');
+                            loadAdminPortfolio();
+                            loadPortfolio();
+                        }
+                    });
+                }
+            });
+        }
+
+        // =============================================
+        // Admin Settings Management
+        // =============================================
+        async function loadAdminSettings() {
+            const result = await api.get('/settings');
+            if (result.success) {
+                const settings = result.data;
+                const form = document.querySelector('.settings-form');
+                if (form) {
+                    form.innerHTML = `
+                        <div class="form-group">
+                            <label>Site Title</label>
+                            <input type="text" name="site_title" value="${settings.site_title || ''}">
+                        </div>
+                        <div class="form-group">
+                            <label>Tagline</label>
+                            <input type="text" name="site_tagline" value="${settings.site_tagline || ''}">
+                        </div>
+                        <div class="form-group">
+                            <label>Contact Email</label>
+                            <input type="email" name="contact_email" value="${settings.contact_email || ''}">
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="text" name="contact_phone" value="${settings.contact_phone || ''}">
+                        </div>
+                        <div class="form-group">
+                            <label>Address</label>
+                            <textarea name="address" rows="3">${settings.address || ''}</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Working Hours</label>
+                            <input type="text" name="working_hours" value="${settings.working_hours || ''}">
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-save"></i> Save Changes
+                        </button>
+                    `;
+
+                    form.onsubmit = async (e) => {
+                        e.preventDefault();
+                        const formData = new FormData(form);
+                        const settingsData = {};
+                        formData.forEach((value, key) => {
+                            settingsData[key] = value;
+                        });
+
+                        const result = await api.put('/settings', settingsData);
+                        if (result.success) {
+                            showNotification('Settings saved successfully', 'success');
+                        } else {
+                            showNotification('Failed to save settings', 'error');
+                        }
+                    };
+                }
+            }
+        }
+
+        // =============================================
+        // Admin Tabs
+        // =============================================
+        const adminTabs = document.querySelectorAll('.admin-tab');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        adminTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                adminTabs.forEach(t => t.classList.remove('active'));
+                tabContents.forEach(c => c.classList.remove('active'));
+                
+                tab.classList.add('active');
+                document.getElementById(tab.dataset.tab).classList.add('active');
+            });
+        });
+
+        // =============================================
+        // Scroll Animation Observer
+        // =============================================
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.portfolio-item, .gallery-item, .service-card, .award-item, .skill-item').forEach(el => {
+            observer.observe(el);
+        });
+
+        // =============================================
+        // Initialize Application
+        // =============================================
+        async function init() {
+            console.log('🎨 Boundless Moments Photography Portfolio');
+            console.log('📡 Connecting to API...');
+            
+            // Check API health
+            const health = await api.get('/health');
+            if (health.status === 'healthy') {
+                console.log('✅ API connected successfully');
+                
+                // Load dynamic content
+                await loadPortfolio();
+                await loadGallery();
+                await checkAuthStatus();
+            } else {
+                console.log('⚠️ API not available, using static content');
+            }
+        }
+
+        // Run initialization
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+<script src="photography.js"></script>
+</html>
